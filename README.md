@@ -48,10 +48,12 @@ from another worktree and building with `--no-pub`.
 With the existing Apple Distribution identity and `GhostMarkAppStore` profile installed:
 
 ```bash
-./tool/build_ios_release.sh
+./tool/build_ios_release.sh 16
 ```
 
-The script runs analysis/tests and exports iOS build 13 as an App Store IPA for `io.eunoialab.ghostmark`, embedding Apple app ID `6836976147` for ratings. Release signing uses the existing team/profile in `ios/ExportOptions.plist`; no signing secrets belong in the repository. iOS uses CocoaPods to select only the file-picker document APIs; unused photo/camera/audio pickers are excluded. This is a temporary fallback because the plugin’s Swift package enables media unconditionally. Submit through Xcode Organizer and App Store Connect. Public release is manual after review approval.
+Pass an available build number greater than the last production build (15). The script runs analysis and tests, then exports and verifies the requested build as an App Store IPA for `io.eunoialab.ghostmark`, embedding Apple app ID `6836976147` for ratings. Release signing uses the existing team/profile in `ios/ExportOptions.plist`; no signing secrets belong in the repository. iOS uses CocoaPods to select only the file-picker document APIs; unused photo/camera/audio pickers are excluded. This is a temporary fallback because the plugin’s Swift package enables media unconditionally. Submit through Xcode Organizer and App Store Connect. Public release is manual after review approval.
+
+See the [iOS release guide](docs/IOS-RELEASE.md) for build-number and IPA checks.
 
 ## Riverpod
 Riverpod is configured to use code generation, run the following command to run code generation.
