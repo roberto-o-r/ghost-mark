@@ -1,10 +1,11 @@
 # Iteration 008: Private feedback and Android/iOS submissions
 
 - **Date:** 2026-11-19 to 2026-11-19
-- **Status:** Iteration completed, awaiting merge — PR14
+- **Status:** Completed (merged and production releases verified in iteration 009)
 - **Area:** product / research / engineering / distribution
-- **Version:** Android 1.5.0+12 submitted; iOS 1.5.0 (13) submitted
-- **PR:** App PR14: https://github.com/roberto-o-r/ghost-mark/pull/14 (open, unmerged). Privacy PR106: https://eunoiaorg.visualstudio.com/Eunoia/_git/Eunoia/pullrequest/106 (completed).
+- **Version:** Android 1.5.0+12 live; iOS 1.5.0 (15) live
+- **PR:** App PR14: https://github.com/roberto-o-r/ghost-mark/pull/14 (merged as `612be6c`). Privacy PR106: https://eunoiaorg.visualstudio.com/Eunoia/_git/Eunoia/pullrequest/106 (completed).
+- **Release state:** Verified live (see [iteration 009](009-store-release-validation.md) for the subsequent iOS resubmission and production validation)
 
 ## Context
 GhostMark is a local-only Flutter Markdown editor. Discovery verified Android1.4.1 active after its startup hotfix; latest28-day counts were9 device acquisitions,1 first open and6 monthly active devices. Five written reviews predated the recent releases. No open GitHub issues/PRs. The existing iOS runner had an example identity. The public GhostMark privacy link incorrectly redirected to Animalia.

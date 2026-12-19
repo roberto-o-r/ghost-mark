@@ -1,12 +1,13 @@
 # Iteration 010 — iOS release build number
 
 - **Date:** 2026-12-14 (Mexico City)
-- **Status:** Local validation complete, awaiting repository review
+- **Status:** Completed
+- **Closed:** 2026-12-14
 - **Area:** Engineering and release operations
 - **Version:** GhostMark 1.5.0, production iOS build 15
 - **Validation build:** 1.5.0 (16)
-- **Review branch:** `codex/ios-release-build-number`
-- **Release state:** Local tooling validation
+- **PR:** [#15](https://github.com/roberto-o-r/ghost-mark/pull/15), merged as `64d07ba`
+- **Release state:** No app release applicable
 
 ## Context
 
@@ -30,6 +31,6 @@ The owner selected the iOS build-number guard. Editor readability and store disc
 
 ## Release and follow-up
 
-Build 16 was exported for local validation. The IPA stayed local. App Store Connect availability and upload validation are outside this iteration.
+PR #15 was squash-merged on December 14, 2026, and all five merged files matched the validated branch. Build 16 was exported for local validation. The IPA stayed local. App Store Connect availability and upload validation are outside this iteration.
 
 At the next iOS packaging run, use an available build number greater than the production baseline. After a later build reaches production, update `last_released_build` in the script.

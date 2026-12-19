@@ -1,7 +1,8 @@
 # GhostMark
-GhostMark is a lightweight, open-source Markdown editor for mobile devices, built for focused, distraction-free writing.
+GhostMark is a free, open-source Markdown editor for Android, iPhone and iPad. Write notes, drafts and checklists offline, format text with one tap, and preview or export your Markdown files.
 
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.eunoia.ghost_mark)
+- [Get GhostMark for Android on Google Play](https://play.google.com/store/apps/details?id=com.eunoia.ghost_mark)
+- [Get GhostMark for iPhone and iPad on the App Store](https://apps.apple.com/app/id6836976147)
 
 ## Features
 - Helpful editable starter document on first launch
@@ -9,11 +10,11 @@ GhostMark is a lightweight, open-source Markdown editor for mobile devices, buil
 - One-tap formatting toolbar above the keyboard (headings, bold, italic, lists, checklists, links, code)
 - Selectable Markdown preview with working web links and heading navigation
 - Open UTF-8 text files and save standard `.md` files
-- Local-only storage: no account, no cloud
+- Local-only storage with no account, ads or cloud document service
 
 ## Feedback
 
-Use **More options → Share feedback** from Edit or View. The optional web form receives only the app name; document content is never attached. A dismissible invitation appears after 14 calendar days from first use of this feature, and stays hidden while the keyboard is open. **Rate GhostMark** opens the listing for the current platform once available.
+Use **More options → Share feedback** from Edit or View. The optional web form receives only the app name; document content is never attached. A dismissible invitation appears after 14 calendar days from first use of this feature, and stays hidden while the keyboard is open. **Rate GhostMark** opens the store listing for your platform.
 
 The menu also links to the [GhostMark privacy policy](https://eunoialab.io/privacy/ghostmark).
 

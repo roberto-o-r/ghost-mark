@@ -2,20 +2,19 @@
 GhostMark: Markdown Editor
 
 # Short description
-Distraction-free Markdown editor with one-tap formatting and instant preview.
+Write Markdown notes offline with one-tap formatting, preview, and .md export.
 
 # Full description
-GhostMark is a clean, distraction-free Markdown editor for your phone. Write notes, drafts and to-do lists in plain Markdown, format them with one tap, and see the result instantly.
+GhostMark is a private, offline Markdown editor for Android. Write notes, drafts, checklists and README files in plain text, format them with one tap, and preview the result.
 
-What you can do:
-• One-tap formatting – A toolbar right above the keyboard adds headings, bold, italic, bullet lists, checklists, links and code. No more hunting for # and * on the symbol keyboard. Select text first to format it, or start formatting right where you're typing.
-• Interactive preview – Switch to View to see your document rendered, select text, open web links and jump to headings within the document.
-• Open and save .md files – Open Markdown files from your device, and save your writing as standard .md files you can use in other Markdown apps.
-• Autosave – Everything is saved as you type.
-• Private and offline – No account, no sign-up, no cloud. Your writing stays on your device.
-• Minimal interface – Just your text and a toolbar. Nothing else gets in the way.
+• Format with one tap — Add headings, bold and italic text, bullet lists, checklists, links and code using the toolbar above your keyboard.
+• Interactive preview — Select rendered text, open web links and jump to headings within your document.
+• Open and save text files — Import UTF-8 text, including .md, .txt and files without extensions. Export your writing as standard .md files using the system file picker.
+• Local autosave — Return to your current draft when you reopen GhostMark. New installations include a short, editable Markdown example to help you get started.
+• Private and offline — Write without an account, ads, tracking or a cloud document service.
+• Optional feedback — Share your thoughts through the menu, which opens a separate web form.
 
-Whether you're jotting down a quick note, keeping a checklist or drafting a blog post or README, GhostMark keeps you focused on the words, not the tools.
+Whether you're keeping a checklist or drafting a blog post, GhostMark helps you focus on your writing.
 
 # Screenshots
 `Design/Store/Screenshots/1.2.1/`, in order: 1-editor, 2-toolbar, 3-preview, 4-open-save. Regenerate with `Design/Store/Tools/compose_screenshots.py`.
