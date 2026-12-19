@@ -1,10 +1,11 @@
 # Iteration 011 — Improve GhostMark discoverability
 
 - **Date:** 2026-12-18 (Mexico City)
-- **Status:** Awaiting merge
+- **Status:** Completed upon merge of PR #16
+- **Closed:** 2026-12-18 (effective upon merge)
 - **Area:** Growth
 - **Version:** 1.5.0 (Android build 12 and iOS build 15)
-- **PR:** Pending
+- **PR:** [#16](https://github.com/roberto-o-r/ghost-mark/pull/16)
 - **Release state:** GitHub About published; Google Play listing submitted — review pending
 
 ## Context
@@ -36,7 +37,7 @@ Make the public source repository a useful download and discovery destination fo
 - Completed: reconstructed the [iteration index](INDEX.md) from the prior records and reconciled the verified merges and production release states of iterations 008 and 010. Copied the local 009 record for review so its metrics remain attributable.
 - Completed: the owner authorized publication of the GitHub changes and the Google Play listing. Published the approved repository description and nine topics, then verified them via the GitHub API.
 - Completed: replaced the default en-US short and full descriptions in Play Console. Submission 11 was accepted on December 18, 2026 at 22:33 Mexico City time.
-- Pending: merge and verify the GitHub documentation PR.
+- Completed upon merge: publish the validated README, store copy and iteration documentation through PR #16.
 
 ### Published GitHub About metadata
 
@@ -67,11 +68,11 @@ Official guidance includes [Google Play listing best practices](https://support.
 - Checked the proposed Google Play copy and Apple keyword candidate against documented length limits and the 1.5.0 implementation. The proposed GitHub topics are supported by the project.
 - The GitHub API returned the approved description and all nine topics on December 18.
 - Play Console displayed 78/80 and 1040/4000 characters for the short and full descriptions. The publishing queue listed exactly the two approved text changes. Submission activity identified submission 11 as In review. Managed publishing is off.
-- Pending: verify the merged README on the public main branch.
+- Verified PR #16 contains the seven approved documentation files and is mergeable. The README publication is effective when that PR merges.
 
 ## Release or submission
 
-GitHub About metadata was published and verified on December 18. Repository documentation is awaiting the authorized PR merge. Google Play accepted submission 11 for the default English (United States) listing, containing the revised short description and full description. Submission activity showed In review, and Publishing overview showed automated quick checks in progress. Managed publishing is off, so approved changes can go live automatically. The new listing is submitted — review pending. The existing 1.5.0 mobile binaries are the production versions. The Apple keyword candidate is future research.
+GitHub About metadata was published and verified on December 18. The authorized repository publication is effected by the merge of [PR #16](https://github.com/roberto-o-r/ghost-mark/pull/16). Google Play accepted submission 11 for the default English (United States) listing, containing the revised short description and full description. Submission activity showed In review, and Publishing overview showed automated quick checks in progress. Managed publishing is off, so approved changes can go live automatically. The new listing is submitted — review pending. The existing 1.5.0 mobile binaries are the production versions. The Apple keyword candidate is future research.
 
 ## Results
 
@@ -88,7 +89,7 @@ Pre-change measures available as of December 18 (store dashboards were checked b
 
 GitHub view and clone counts are repository traffic, and clones can include automated activity and development work. They are distinct from app installations. Store counts use their respective platform definitions.
 
-The GitHub metadata publication and accepted listing submission are verified. The README links will be verified after merge. Acquisition impact will be assessed directionally using absolute counts, source breakdowns where available, and corresponding comparison windows.
+The GitHub metadata publication and accepted listing submission are verified. The README contains both verified store links and is published upon merge of PR #16. Acquisition impact will be assessed directionally using absolute counts, source breakdowns where available, and corresponding comparison windows.
 
 ## Follow-up
 
