@@ -9,6 +9,7 @@ GhostMark is a free, open-source Markdown editor for Android, iPhone and iPad. W
 - Simple and clean Markdown editor with autosave
 - One-tap formatting toolbar above the keyboard (headings, bold, italic, lists, checklists, links, code)
 - Selectable Markdown preview with working web links and heading navigation
+- Remote images stay offline by default. Tap **Open image** to view one in your browser, or enable **More options → Settings → Load remote images** to show them inline.
 - Open UTF-8 text files and save standard `.md` files
 - Local-only storage with no account, ads or cloud document service
 

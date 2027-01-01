@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 import 'package:ghost_mark/features/preview/data/preview_links.dart';
@@ -16,12 +18,14 @@ Future<bool> launchExternalWebLink(Uri uri) =>
 /// heading navigation.
 class NavigableMarkdown extends StatefulWidget {
   final String data;
+  final bool loadRemoteImages;
   final ExternalLinkLauncher launchExternalLink;
   final ScrollController? controller;
 
   const NavigableMarkdown({
     super.key,
     required this.data,
+    this.loadRemoteImages = false,
     this.launchExternalLink = launchExternalWebLink,
     this.controller,
   });
@@ -119,6 +123,47 @@ class _NavigableMarkdownState extends State<NavigableMarkdown> {
     if (!launched) _showMessage('Could not open link.');
   }
 
+  Widget _offlineImage(Uri uri, String? title, String? alt) {
+    final description = alt?.trim() ?? '';
+    if (externalWebUri(uri.toString()) != null) {
+      return TextButton(
+        onPressed: () => _handleLink(uri.toString()),
+        child: Text(
+            description.isEmpty ? 'Open image' : 'Open image · $description'),
+      );
+    }
+
+    // The image builder also receives embedded images and device-local paths.
+    final fallback =
+        Text(description.isEmpty ? 'Image unavailable' : description);
+    Widget onError(BuildContext context, Object error, StackTrace? stack) =>
+        fallback;
+
+    try {
+      if (uri.scheme == 'resource') {
+        return Image.asset(uri.path, errorBuilder: onError);
+      }
+      if (uri.scheme == 'data') {
+        final data = uri.data;
+        if (data != null && data.mimeType.startsWith('image/')) {
+          return Image.memory(data.contentAsBytes(), errorBuilder: onError);
+        }
+      }
+      if (!kIsWeb &&
+          (uri.scheme == 'file' || uri.scheme.isEmpty) &&
+          uri.host.isEmpty &&
+          !uri.hasQuery &&
+          !uri.hasFragment) {
+        return Image.file(File.fromUri(uri), errorBuilder: onError);
+      }
+    } on FormatException {
+      return fallback;
+    } on UnsupportedError {
+      return fallback;
+    }
+    return fallback;
+  }
+
   @override
   Widget build(BuildContext context) {
     return SelectionArea(
@@ -126,6 +171,9 @@ class _NavigableMarkdownState extends State<NavigableMarkdown> {
         controller: _controller,
         padding: const EdgeInsets.all(16),
         child: _AnchoredMarkdownBody(
+          // The renderer only reparses when the data or style changes.
+          key: ValueKey(widget.loadRemoteImages),
+          imageBuilder: widget.loadRemoteImages ? null : _offlineImage,
           data: widget.data,
           anchorKeysByBlock: _anchorKeysByBlock,
           onTapLink: (text, href, title) => unawaited(_handleLink(href)),
@@ -141,6 +189,8 @@ class _AnchoredMarkdownBody extends MarkdownWidget {
   final Map<int, GlobalKey> anchorKeysByBlock;
 
   _AnchoredMarkdownBody({
+    super.key,
+    super.imageBuilder,
     required super.data,
     required this.anchorKeysByBlock,
     required super.onTapLink,

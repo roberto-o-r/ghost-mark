@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:ghost_mark/features/editor/presentation/editor_screen.dart';
 import 'package:ghost_mark/features/preview/presentation/preview_screen.dart';
 import 'package:ghost_mark/features/feedback/feedback.dart';
+import 'package:ghost_mark/features/settings/settings_screen.dart';
 import 'package:ghost_mark/shared/custom_app_bar.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -90,6 +91,9 @@ class _MainScreenState extends State<MainScreen> {
         onClear: currentIndex == 0
             ? () => EditorScreen.clearFileAction?.call(context)
             : null,
+        onSettings: () => Navigator.of(context).push<void>(
+          MaterialPageRoute(builder: (_) => const SettingsScreen()),
+        ),
         onFeedback: () => openLink(feedbackUri()),
         onPrivacy: () => openLink(privacyUri(), dismissInvitation: false),
         onRate: rating == null ? null : () => openLink(rating),
