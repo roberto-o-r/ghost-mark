@@ -21,6 +21,12 @@ Whether you're keeping a checklist or drafting a blog post, GhostMark helps you 
 
 # Release Notes
 
+## Version 13 (1.6.0)
+<en-US>
+- Choose whether View loads remote images automatically in More options → Settings. The setting starts off. Tap Open image to view a single image in your browser.
+- Fixed the narrow preview border that appeared when the editor was empty.
+</en-US>
+
 ## Version 12 (1.5.0)
 <en-US>
 GhostMark 1.5.0 – Share your feedback
