@@ -6,6 +6,7 @@ import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:ghost_mark/features/editor/application/document_notifier.dart';
+import 'package:ghost_mark/features/preview/presentation/navigable_markdown.dart';
 import 'package:ghost_mark/main.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -121,6 +122,23 @@ void main() {
       await pumpApp(tester);
 
       expect(editorText(tester), isEmpty);
+    });
+
+    testWidgets('empty preview fills the same width as the editor', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(320, 700);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      await pumpApp(tester);
+
+      final editorWidth = tester.getSize(find.byType(TextField)).width;
+      await tester.tap(find.text('View'));
+      await tester.pumpAndSettle();
+
+      expect(tester.getSize(find.byType(NavigableMarkdown)).width, editorWidth);
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('preserves existing saved content', (tester) async {

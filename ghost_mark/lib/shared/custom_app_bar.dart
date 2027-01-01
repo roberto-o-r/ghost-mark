@@ -6,6 +6,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   final VoidCallback? onOpen;
   final VoidCallback? onSave;
   final VoidCallback? onClear;
+  final VoidCallback? onSettings;
   final VoidCallback? onFeedback;
   final VoidCallback? onRate;
   final VoidCallback? onPrivacy;
@@ -15,6 +16,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
       this.onOpen,
       this.onSave,
       this.onClear,
+      this.onSettings,
       this.onFeedback,
       this.onRate,
       this.onPrivacy})
@@ -53,6 +55,8 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
           tooltip: 'More options',
           onSelected: (action) {
             switch (action) {
+              case 'settings':
+                onSettings?.call();
               case 'feedback':
                 onFeedback?.call();
               case 'rate':
@@ -62,6 +66,8 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
             }
           },
           itemBuilder: (_) => [
+            if (onSettings != null)
+              const PopupMenuItem(value: 'settings', child: Text('Settings')),
             const PopupMenuItem(
                 value: 'feedback', child: Text('Share feedback')),
             if (onRate != null)
