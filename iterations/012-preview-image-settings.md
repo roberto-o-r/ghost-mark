@@ -1,10 +1,10 @@
 # Iteration 012 — Remote image settings and empty preview
 
 - **Date:** 2027-01-01 (Mexico City)
-- **Status:** Awaiting merge
+- **Status:** Awaiting mobile release or submission upon merge of PR #17
 - **Area:** Product and engineering
 - **Version:** 1.5.0 (development base)
-- **PR:** Review branch `codex/preview-image-settings`
+- **PR:** [#17](https://github.com/roberto-o-r/ghost-mark/pull/17)
 - **Release state:** Prepared locally
 
 ## Context
@@ -28,7 +28,8 @@ Reproduce the layout issue, add targeted widget checks for the settings flow and
 - Completed: added **More options → Settings → Load remote images** on Edit and View. The setting is stored locally and defaults to off. When off, remote images offer an explicit browser action with the image description. When on, the existing renderer handles inline images.
 - Completed: stretched the preview container across the available width. Added the Android internet permission to the main manifest for opted-in image loading and documented the setting in the README.
 - Completed: added nine regression checks and built local Android and iOS artifacts.
-- Pending: authorized repository review and merge, then mobile release preparation and submission.
+- Completed: opened PR #17 and received owner authorization to merge.
+- Pending: Android and iOS release preparation and submissions.
 
 ## Validation
 
@@ -40,7 +41,7 @@ Reproduce the layout issue, add targeted widget checks for the settings flow and
 
 ## Release or submission
 
-The owner authorized a draft PR from `codex/preview-image-settings`. The merge and Android and iOS releases require separate authorization. The development base remains 1.5.0.
+The owner authorized the merge of PR #17 into main. Android and iOS release actions require separate authorization. The development base remains 1.5.0.
 
 ## Results
 
